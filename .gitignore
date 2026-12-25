@@ -1,0 +1,5 @@
+rockyou.txt
+*.img
+__pycache__/
+backup
+*.bin
